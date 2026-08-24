@@ -1,0 +1,2982 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Adarsh Namdeo | Electronics Engineer
+    </title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+
+        /* =====================================================
+           VARIABLES
+        ===================================================== */
+
+        :root {
+
+            --orange: #efa45b;
+            --orange-dark: #dc8741;
+
+            --cream: #fff5dc;
+            --cream-light: #fffaf0;
+
+            --brown: #432b1b;
+            --brown-light: #70472b;
+
+            --green: #70a153;
+            --green-dark: #3f663c;
+
+            --red: #d95b49;
+            --blue: #65a4bd;
+
+            --yellow: #ffd36e;
+
+            --shadow:
+                rgba(67, 43, 27, 0.25);
+
+        }
+
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+
+            margin: 0;
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+
+        html {
+
+            scroll-behavior: smooth;
+
+        }
+
+
+        body {
+
+            font-family:
+                "Nunito",
+                sans-serif;
+
+            background:
+                var(--cream);
+
+            color:
+                var(--brown);
+
+            overflow-x:
+                hidden;
+
+        }
+
+
+        /* =====================================================
+           TOP HEADER
+        ===================================================== */
+
+        .top-header {
+
+            height: 72px;
+
+            background:
+                var(--orange);
+
+            border-bottom:
+                5px solid var(--brown);
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            position:
+                relative;
+
+            z-index:
+                50;
+
+        }
+
+
+        .logo {
+
+            background:
+                #ffd08a;
+
+            border:
+                4px solid var(--brown);
+
+            border-top:
+                none;
+
+            border-radius:
+                0 0 25px 25px;
+
+            padding:
+                7px 48px 12px;
+
+            font-family:
+                "Fredoka",
+                sans-serif;
+
+            font-size:
+                2rem;
+
+            font-weight:
+                700;
+
+            letter-spacing:
+                1px;
+
+            box-shadow:
+                0 5px 0 var(--shadow);
+
+        }
+
+
+        .header-icon {
+
+            position:
+                absolute;
+
+            width:
+                50px;
+
+            height:
+                50px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            background:
+                #fff0c7;
+
+            border:
+                4px solid var(--brown);
+
+            border-radius:
+                50%;
+
+            font-size:
+                1.7rem;
+
+            box-shadow:
+                4px 4px 0 var(--brown);
+
+            animation:
+                floatingIcon 4s ease-in-out infinite;
+
+        }
+
+
+        .header-icon.left {
+
+            left:
+                24%;
+
+        }
+
+
+        .header-icon.right {
+
+            right:
+                24%;
+
+        }
+
+
+        @keyframes floatingIcon {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-6px);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+
+            min-height:
+                620px;
+
+            padding:
+                55px 6% 105px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            border-bottom:
+                5px solid var(--brown);
+
+            overflow:
+                hidden;
+
+            position:
+                relative;
+
+            background:
+
+                linear-gradient(
+                    90deg,
+                    rgba(255,235,195,.94),
+                    rgba(255,235,195,.60),
+                    rgba(255,235,195,.25)
+                ),
+
+                repeating-linear-gradient(
+                    0deg,
+                    rgba(67,43,27,.035) 0px,
+                    rgba(67,43,27,.035) 2px,
+                    transparent 2px,
+                    transparent 6px
+                ),
+
+                #dfb77c;
+
+        }
+
+
+        /* Decorative workshop lights */
+
+        .hero::before {
+
+            content:
+                "⚙       💡       🔧       ⚡       🧰";
+
+            position:
+                absolute;
+
+            top:
+                20px;
+
+            left:
+                50%;
+
+            transform:
+                translateX(-50%);
+
+            width:
+                90%;
+
+            text-align:
+                center;
+
+            font-size:
+                1.8rem;
+
+            letter-spacing:
+                50px;
+
+            opacity:
+                .25;
+
+            pointer-events:
+                none;
+
+        }
+
+
+        .hero-inner {
+
+            width:
+                min(1200px, 100%);
+
+            margin:
+                auto;
+
+            display:
+                grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            align-items:
+                center;
+
+            gap:
+                25px;
+
+            position:
+                relative;
+
+            z-index:
+                2;
+
+        }
+
+
+        /* =====================================================
+           HERO SPEECH CARD
+        ===================================================== */
+
+        .speech-card {
+
+            background:
+                var(--cream-light);
+
+            border:
+                5px solid var(--brown);
+
+            border-radius:
+                38px;
+
+            padding:
+                34px;
+
+            box-shadow:
+                8px 8px 0 var(--brown);
+
+            position:
+                relative;
+
+            z-index:
+                5;
+
+            animation:
+                cardFloat 5s ease-in-out infinite;
+
+        }
+
+
+        .speech-card::after {
+
+            content:
+                "";
+
+            position:
+                absolute;
+
+            right:
+                -29px;
+
+            bottom:
+                45px;
+
+            width:
+                50px;
+
+            height:
+                50px;
+
+            background:
+                var(--cream-light);
+
+            border-right:
+                5px solid var(--brown);
+
+            border-bottom:
+                5px solid var(--brown);
+
+            transform:
+                rotate(-45deg);
+
+        }
+
+
+        @keyframes cardFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-7px);
+
+            }
+
+        }
+
+
+        .badge {
+
+            display:
+                inline-block;
+
+            background:
+                #b8d68d;
+
+            border:
+                3px solid var(--brown);
+
+            border-radius:
+                30px;
+
+            padding:
+                6px 14px;
+
+            font-weight:
+                900;
+
+            margin-bottom:
+                16px;
+
+        }
+
+
+        .hero-name {
+
+            font-family:
+                "Fredoka",
+                sans-serif;
+
+            font-size:
+                clamp(3.2rem, 6vw, 5.4rem);
+
+            line-height:
+                .85;
+
+            letter-spacing:
+                -2px;
+
+            margin-bottom:
+                20px;
+
+        }
+
+
+        .red {
+
+            color:
+                var(--red);
+
+        }
+
+
+        .blue {
+
+            color:
+                var(--blue);
+
+        }
+
+
+        .green {
+
+            color:
+                var(--green);
+
+        }
+
+
+        .hero-description {
+
+            font-family:
+                "Fredoka",
+                sans-serif;
+
+            font-size:
+                clamp(1.25rem, 2.5vw, 1.8rem);
+
+            line-height:
+                1.1;
+
+        }
+
+
+        .hero-description strong {
+
+            color:
+                var(--green-dark);
+
+        }
+
+
+        /* =====================================================
+           BUTTONS
+        ===================================================== */
+
+        .hero-buttons {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                14px;
+
+            margin-top:
+                27px;
+
+        }
+
+
+        .btn {
+
+            display:
+                inline-block;
+
+            text-decoration:
+                none;
+
+            padding:
+                11px 20px;
+
+            border:
+                4px solid var(--brown);
+
+            border-radius:
+                15px;
+
+            font-weight:
+                900;
+
+            color:
+                var(--brown);
+
+            box-shadow:
+                0 5px 0 var(--brown);
+
+            transition:
+                .18s;
+
+            cursor:
+                pointer;
+
+        }
+
+
+        .btn:hover {
+
+            transform:
+                translateY(4px);
+
+            box-shadow:
+                0 1px 0 var(--brown);
+
+        }
+
+
+        .btn.green {
+
+            background:
+                var(--green);
+
+            color:
+                white;
+
+        }
+
+
+        .btn.yellow {
+
+            background:
+                var(--yellow);
+
+        }
+
+
+        /* =====================================================
+           CROCODILE
+        ===================================================== */
+
+        .character-area {
+
+            min-height:
+                500px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            position:
+                relative;
+
+        }
+
+
+        .crocodile {
+
+            width:
+                min(530px, 100%);
+
+            max-height:
+                560px;
+
+            object-fit:
+                contain;
+
+            /*
+                Your uploaded crocodile image.
+            */
+
+            filter:
+                drop-shadow(
+                    8px 12px 0 rgba(67,43,27,.22)
+                );
+
+            animation:
+                crocodileFloat 4s ease-in-out infinite;
+
+            transform-origin:
+                center bottom;
+
+            position:
+                relative;
+
+            z-index:
+                4;
+
+        }
+
+
+        @keyframes crocodileFloat {
+
+            0%,
+            100% {
+
+                transform:
+                    translateY(0)
+                    rotate(1deg);
+
+            }
+
+            50% {
+
+                transform:
+                    translateY(-10px)
+                    rotate(-1deg);
+
+            }
+
+        }
+
+
+        /* =====================================================
+           NAVIGATION
+        ===================================================== */
+
+        nav {
+
+            position:
+                sticky;
+
+            top:
+                0;
+
+            z-index:
+                40;
+
+            background:
+                #f3bd77;
+
+            border-bottom:
+                5px solid var(--brown);
+
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            gap:
+                5px;
+
+            padding:
+                8px;
+
+            overflow-x:
+                auto;
+
+        }
+
+
+        .nav-item {
+
+            min-width:
+                100px;
+
+            padding:
+                7px 12px;
+
+            text-align:
+                center;
+
+            color:
+                var(--brown);
+
+            text-decoration:
+                none;
+
+            font-weight:
+                900;
+
+            border:
+                3px solid transparent;
+
+            border-radius:
+                16px;
+
+            transition:
+                .2s;
+
+        }
+
+
+        .nav-icon {
+
+            display:
+                block;
+
+            font-size:
+                1.7rem;
+
+            margin-bottom:
+                2px;
+
+        }
+
+
+        .nav-item:hover,
+        .nav-item.active {
+
+            background:
+                #ffedc8;
+
+            border-color:
+                var(--brown);
+
+            box-shadow:
+                4px 4px 0 var(--brown);
+
+            transform:
+                translateY(-4px);
+
+        }
+
+
+        /* =====================================================
+           COMMON SECTION
+        ===================================================== */
+
+        section {
+
+            padding:
+                90px 6%;
+
+        }
+
+
+        .container {
+
+            width:
+                min(1100px, 100%);
+
+            margin:
+                auto;
+
+        }
+
+
+        .section-title {
+
+            text-align:
+                center;
+
+            font-family:
+                "Fredoka",
+                sans-serif;
+
+            font-size:
+                clamp(2.5rem, 5vw, 4rem);
+
+            margin-bottom:
+                10px;
+
+        }
+
+
+        .section-title span {
+
+            color:
+                var(--green-dark);
+
+        }
+
+
+        .section-subtitle {
+
+            max-width:
+                700px;
+
+            margin:
+                0 auto 40px;
+
+            text-align:
+                center;
+
+            line-height:
+                1.6;
+
+        }
+
+
+        /* =====================================================
+           CARDS
+        ===================================================== */
+
+        .card {
+
+            background:
+                var(--cream-light);
+
+            border:
+                4px solid var(--brown);
+
+            border-radius:
+                24px;
+
+            padding:
+                27px;
+
+            box-shadow:
+                6px 6px 0 var(--brown);
+
+        }
+
+
+        .card h3 {
+
+            font-family:
+                "Fredoka",
+                sans-serif;
+
+            font-size:
+                1.7rem;
+
+            color:
+                var(--red);
+
+            margin-bottom:
+                10px;
+
+        }
+
+
+        /* =====================================================
+           ABOUT
+        ===================================================== */
+
+        .about-grid {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap:
+                24px;
+
+        }
+
+
+        .skills {
+
+            display:
+                flex;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                8px;
+
+            margin-top:
+                18px;
+
+        }
+
+
+        .skill {
+
+            background:
+                #d5e6af;
+
+            border:
+                3px solid var(--brown);
+
+            border-radius:
+                20px;
+
+            padding:
+                5px 11px;
+
+            font-weight:
+                900;
+
+        }
+
+
+        /* =====================================================
+           PROJECTS
+        ===================================================== */
+
+        .projects-section {
+
+            background:
+                #f5bf73;
+
+            border-top:
+                5px solid var(--brown);
+
+            border-bottom:
+                5px solid var(--brown);
+
+        }
+
+
+        .project-grid {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap:
+                22px;
+
+        }
+
+
+        .project-card {
+
+            padding:
+                0;
+
+            overflow:
+                hidden;
+
+            transition:
+                .25s;
+
+        }
+
+
+        .project-card:hover {
+
+            transform:
+                translateY(-8px)
+                rotate(-1deg);
+
+        }
+
+
+        .project-icon {
+
+            height:
+                155px;
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            font-size:
+                4rem;
+
+            background:
+                #d9e5b8;
+
+            border-bottom:
+                4px solid var(--brown);
+
+        }
+
+
+        .project-info {
+
+            padding:
+                20px;
+
+        }
+
+
+        .project-info h3 {
+
+            color:
+                var(--brown);
+
+        }
+
+
+        .project-info p {
+
+            margin:
+                10px 0 15px;
+
+            line-height:
+                1.5;
+
+        }
+
+
+        .tag {
+
+            display:
+                inline-block;
+
+            background:
+                var(--yellow);
+
+            border:
+                2px solid var(--brown);
+
+            border-radius:
+                8px;
+
+            padding:
+                4px 9px;
+
+            font-size:
+                .8rem;
+
+            font-weight:
+                900;
+
+        }
+
+
+        /* =====================================================
+           SERVICES
+        ===================================================== */
+
+        .service-grid {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap:
+                18px;
+
+        }
+
+
+        .service {
+
+            text-align:
+                center;
+
+        }
+
+
+        .service-icon {
+
+            font-size:
+                3rem;
+
+            margin-bottom:
+                10px;
+
+        }
+
+
+        .service h3 {
+
+            font-size:
+                1.35rem;
+
+        }
+
+
+        /* =====================================================
+           BLOG
+        ===================================================== */
+
+        .blog-section {
+
+            background:
+                #fff0c7;
+
+            border-top:
+                5px solid var(--brown);
+
+        }
+
+
+        .blog-grid {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap:
+                24px;
+
+        }
+
+
+        /* =====================================================
+           CONTACT
+        ===================================================== */
+
+        .contact-section {
+
+            background:
+                var(--green-dark);
+
+            color:
+                white;
+
+            border-top:
+                5px solid var(--brown);
+
+        }
+
+
+        .contact-grid {
+
+            display:
+                grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap:
+                35px;
+
+            align-items:
+                center;
+
+        }
+
+
+        .contact-heading {
+
+            font-family:
+                "Fredoka",
+                sans-serif;
+
+            font-size:
+                clamp(2.5rem, 5vw, 4rem);
+
+        }
+
+
+        .contact-heading span {
+
+            color:
+                var(--yellow);
+
+        }
+
+
+        .contact-text {
+
+            margin-top:
+                20px;
+
+            font-size:
+                1.15rem;
+
+            line-height:
+                1.7;
+
+        }
+
+
+        .contact-form {
+
+            color:
+                var(--brown);
+
+        }
+
+
+        .contact-form label {
+
+            display:
+                block;
+
+            font-weight:
+                900;
+
+            margin:
+                10px 0 4px;
+
+        }
+
+
+        .contact-form input,
+        .contact-form textarea {
+
+            width:
+                100%;
+
+            padding:
+                12px;
+
+            border:
+                3px solid var(--brown);
+
+            border-radius:
+                12px;
+
+            background:
+                #fffdf5;
+
+            font-family:
+                inherit;
+
+            font-size:
+                1rem;
+
+            outline:
+                none;
+
+        }
+
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+
+            border-color:
+                var(--green);
+
+        }
+
+
+        .contact-form textarea {
+
+            height:
+                130px;
+
+            resize:
+                vertical;
+
+        }
+
+
+        .contact-form button {
+
+            margin-top:
+                12px;
+
+            width:
+                100%;
+
+        }
+
+
+        #formStatus {
+
+            margin-top:
+                12px;
+
+            font-weight:
+                900;
+
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+
+            background:
+                #ef9d45;
+
+            border-top:
+                5px solid var(--brown);
+
+            padding:
+                22px;
+
+            text-align:
+                center;
+
+            font-weight:
+                900;
+
+        }
+
+
+        /* =====================================================
+           BACK TO TOP
+        ===================================================== */
+
+        .back-top {
+
+            position:
+                fixed;
+
+            right:
+                20px;
+
+            bottom:
+                25px;
+
+            width:
+                50px;
+
+            height:
+                50px;
+
+            border:
+                4px solid var(--brown);
+
+            border-radius:
+                50%;
+
+            background:
+                var(--yellow);
+
+            font-size:
+                1.4rem;
+
+            font-weight:
+                900;
+
+            cursor:
+                pointer;
+
+            opacity:
+                0;
+
+            pointer-events:
+                none;
+
+            transition:
+                .2s;
+
+            z-index:
+                100;
+
+            box-shadow:
+                4px 4px 0 var(--brown);
+
+        }
+
+
+        .back-top.show {
+
+            opacity:
+                1;
+
+            pointer-events:
+                auto;
+
+        }
+
+
+        /* =====================================================
+           TABLET
+        ===================================================== */
+
+        @media(max-width: 900px) {
+
+            .hero-inner {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .character-area {
+
+                min-height:
+                    450px;
+
+            }
+
+
+            .about-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .project-grid {
+
+                grid-template-columns:
+                    1fr 1fr;
+
+            }
+
+
+            .service-grid {
+
+                grid-template-columns:
+                    1fr 1fr;
+
+            }
+
+
+            .blog-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .contact-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .header-icon {
+
+                display:
+                    none;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media(max-width: 600px) {
+
+            .top-header {
+
+                height:
+                    62px;
+
+            }
+
+
+            .logo {
+
+                font-size:
+                    1.3rem;
+
+                padding:
+                    6px 25px 9px;
+
+            }
+
+
+            .hero {
+
+                padding:
+                    35px 5% 75px;
+
+            }
+
+
+            .speech-card {
+
+                padding:
+                    23px;
+
+                border-radius:
+                    28px;
+
+            }
+
+
+            .speech-card::after {
+
+                display:
+                    none;
+
+            }
+
+
+            .hero-name {
+
+                font-size:
+                    3.4rem;
+
+            }
+
+
+            .character-area {
+
+                min-height:
+                    390px;
+
+            }
+
+
+            .crocodile {
+
+                width:
+                    95%;
+
+                max-height:
+                    400px;
+
+            }
+
+
+            .project-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .service-grid {
+
+                grid-template-columns:
+                    1fr 1fr;
+
+            }
+
+
+            .nav-item {
+
+                min-width:
+                    82px;
+
+                font-size:
+                    .75rem;
+
+            }
+
+
+            .nav-icon {
+
+                font-size:
+                    1.35rem;
+
+            }
+
+
+            section {
+
+                padding:
+                    70px 5%;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="top-header">
+
+        <div class="header-icon left">
+            ⚙️
+        </div>
+
+        <div class="logo">
+            ELECTRODILE
+        </div>
+
+        <div class="header-icon right">
+            ✉️
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <section
+        id="home"
+        class="hero"
+    >
+
+        <div class="hero-inner">
+
+
+            <!-- Text -->
+
+            <div class="speech-card">
+
+                <div class="badge">
+                    ⚡ ELECTRONICS • EMBEDDED • CREATIVE
+                </div>
+
+
+                <h1 class="hero-name">
+
+                    <span class="red">
+                        ADARSH
+                    </span>
+
+                    <br>
+
+                    <span class="blue">
+                        NAM
+                    </span>
+
+                    <span class="green">
+                        DEO
+                    </span>
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Electronics Engineer &
+
+                    <strong>
+                        Embedded Systems Innovator
+                    </strong>
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a
+                        href="#projects"
+                        class="btn green"
+                    >
+                        Explore Projects →
+                    </a>
+
+
+                    <a
+                        href="#contact"
+                        class="btn yellow"
+                    >
+                        Contact Me ✉
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- YOUR CROCODILE -->
+
+            <div class="character-area">
+
+                <img
+                    src="47700.png"
+                    class="crocodile"
+                    alt="Cartoon crocodile electronics engineer"
+                >
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         NAVIGATION
+    ===================================================== -->
+
+    <nav>
+
+
+        <a
+            href="#home"
+            class="nav-item active"
+        >
+
+            <span class="nav-icon">
+                🏠
+            </span>
+
+            Home
+
+        </a>
+
+
+        <a
+            href="#about"
+            class="nav-item"
+        >
+
+            <span class="nav-icon">
+                🐊
+            </span>
+
+            About Me
+
+        </a>
+
+
+        <a
+            href="#projects"
+            class="nav-item"
+        >
+
+            <span class="nav-icon">
+                🧰
+            </span>
+
+            Projects
+
+        </a>
+
+
+        <a
+            href="#services"
+            class="nav-item"
+        >
+
+            <span class="nav-icon">
+                🛠️
+            </span>
+
+            Services
+
+        </a>
+
+
+        <a
+            href="#blog"
+            class="nav-item"
+        >
+
+            <span class="nav-icon">
+                📓
+            </span>
+
+            Blog
+
+        </a>
+
+
+        <a
+            href="#contact"
+            class="nav-item"
+        >
+
+            <span class="nav-icon">
+                📫
+            </span>
+
+            Contact
+
+        </a>
+
+
+    </nav>
+
+
+
+    <!-- =====================================================
+         ABOUT
+    ===================================================== -->
+
+    <section id="about">
+
+        <div class="container">
+
+
+            <h2 class="section-title">
+
+                A Little
+
+                <span>
+                    About Me
+                </span>
+
+            </h2>
+
+
+            <p class="section-subtitle">
+
+                Welcome to my digital electronics workshop —
+                where circuits, embedded systems, robotics
+                and creative ideas meet.
+
+            </p>
+
+
+            <div class="about-grid">
+
+
+                <div class="card">
+
+                    <h3>
+                        👨‍🔧 Who Am I?
+                    </h3>
+
+
+                    <p>
+
+                        I'm Adarsh Namdeo, an electronics-focused
+                        engineer interested in embedded systems,
+                        PCB design, robotics, microcontrollers
+                        and experimental hardware.
+
+                    </p>
+
+
+                    <div class="skills">
+
+                        <span class="skill">
+                            Embedded C
+                        </span>
+
+                        <span class="skill">
+                            Arduino
+                        </span>
+
+                        <span class="skill">
+                            ESP32
+                        </span>
+
+                        <span class="skill">
+                            PCB Design
+                        </span>
+
+                        <span class="skill">
+                            IoT
+                        </span>
+
+                        <span class="skill">
+                            Robotics
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="card">
+
+                    <h3>
+                        🔬 My Workshop
+                    </h3>
+
+
+                    <p>
+
+                        I enjoy taking an idea from a rough concept
+                        to schematic, PCB, firmware and finally
+                        a working prototype.
+
+                    </p>
+
+
+                    <div class="skills">
+
+                        <span class="skill">
+                            KiCad
+                        </span>
+
+                        <span class="skill">
+                            EasyEDA
+                        </span>
+
+                        <span class="skill">
+                            C / C++
+                        </span>
+
+                        <span class="skill">
+                            JavaScript
+                        </span>
+
+                        <span class="skill">
+                            Sensors
+                        </span>
+
+                        <span class="skill">
+                            Flight Controllers
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         PROJECTS
+    ===================================================== -->
+
+    <section
+        id="projects"
+        class="projects-section"
+    >
+
+        <div class="container">
+
+
+            <h2 class="section-title">
+
+                My
+
+                <span>
+                    Projects
+                </span>
+
+                🔧
+
+            </h2>
+
+
+            <p class="section-subtitle">
+
+                A few things from my electronics workshop.
+
+            </p>
+
+
+            <div class="project-grid">
+
+
+                <!-- Project 1 -->
+
+                <article class="card project-card">
+
+                    <div class="project-icon">
+                        🚁
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Custom Flight Controller
+                        </h3>
+
+                        <p>
+
+                            Custom embedded flight-controller
+                            hardware with sensors and MCU control.
+
+                        </p>
+
+                        <span class="tag">
+                            EMBEDDED
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Project 2 -->
+
+                <article class="card project-card">
+
+                    <div class="project-icon">
+                        🤖
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Smart Robot
+                        </h3>
+
+                        <p>
+
+                            Sensor-driven robotic platform
+                            combining motors and wireless control.
+
+                        </p>
+
+                        <span class="tag">
+                            ROBOTICS
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Project 3 -->
+
+                <article class="card project-card">
+
+                    <div class="project-icon">
+                        ⌚
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Digital Watch
+                        </h3>
+
+                        <p>
+
+                            Microcontroller-based watch with
+                            time, date, stopwatch and alarm.
+
+                        </p>
+
+                        <span class="tag">
+                            MICROCONTROLLER
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Project 4 -->
+
+                <article class="card project-card">
+
+                    <div class="project-icon">
+                        📡
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Wireless Controller
+                        </h3>
+
+                        <p>
+
+                            Wireless transmitter and receiver
+                            system for embedded applications.
+
+                        </p>
+
+                        <span class="tag">
+                            RF / IOT
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Project 5 -->
+
+                <article class="card project-card">
+
+                    <div class="project-icon">
+                        💡
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            Voice Switch
+                        </h3>
+
+                        <p>
+
+                            ESP32-based experiment for controlling
+                            physical devices through voice commands.
+
+                        </p>
+
+                        <span class="tag">
+                            ESP32
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- Project 6 -->
+
+                <article class="card project-card">
+
+                    <div class="project-icon">
+                        🧩
+                    </div>
+
+                    <div class="project-info">
+
+                        <h3>
+                            PCB Experiments
+                        </h3>
+
+                        <p>
+
+                            Custom boards, schematics, layouts
+                            and practical electronics prototypes.
+
+                        </p>
+
+                        <span class="tag">
+                            PCB DESIGN
+                        </span>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         SERVICES
+    ===================================================== -->
+
+    <section id="services">
+
+        <div class="container">
+
+
+            <h2 class="section-title">
+
+                What I
+
+                <span>
+                    Do
+                </span>
+
+            </h2>
+
+
+            <p class="section-subtitle">
+
+                Things I can design, build and experiment with.
+
+            </p>
+
+
+            <div class="service-grid">
+
+
+                <div class="card service">
+
+                    <div class="service-icon">
+                        🔌
+                    </div>
+
+                    <h3>
+                        Embedded Systems
+                    </h3>
+
+                    <p>
+                        Microcontrollers, sensors and firmware.
+                    </p>
+
+                </div>
+
+
+                <div class="card service">
+
+                    <div class="service-icon">
+                        🧩
+                    </div>
+
+                    <h3>
+                        PCB Design
+                    </h3>
+
+                    <p>
+                        Schematics, layouts and prototypes.
+                    </p>
+
+                </div>
+
+
+                <div class="card service">
+
+                    <div class="service-icon">
+                        🤖
+                    </div>
+
+                    <h3>
+                        Robotics
+                    </h3>
+
+                    <p>
+                        Control systems and hardware integration.
+                    </p>
+
+                </div>
+
+
+                <div class="card service">
+
+                    <div class="service-icon">
+                        💻
+                    </div>
+
+                    <h3>
+                        Web Projects
+                    </h3>
+
+                    <p>
+                        Interactive interfaces for engineering projects.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         BLOG
+    ===================================================== -->
+
+    <section
+        id="blog"
+        class="blog-section"
+    >
+
+        <div class="container">
+
+
+            <h2 class="section-title">
+
+                Engineer
+
+                <span>
+                    Notes
+                </span>
+
+                📓
+
+            </h2>
+
+
+            <p class="section-subtitle">
+
+                Electronics experiments, project logs,
+                tutorials and things I learn.
+
+            </p>
+
+
+            <div class="blog-grid">
+
+
+                <article class="card">
+
+                    <h3>
+                        ⚡ Building a Flight Controller
+                    </h3>
+
+                    <p>
+
+                        From schematic to PCB to firmware:
+                        document the complete process here.
+
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <h3>
+                        🔧 Electronics Lab Notes
+                    </h3>
+
+                    <p>
+
+                        Circuit explanations, debugging tricks,
+                        experiments and practical electronics.
+
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CONTACT
+    ===================================================== -->
+
+    <section
+        id="contact"
+        class="contact-section"
+    >
+
+        <div class="container">
+
+
+            <div class="contact-grid">
+
+
+                <div>
+
+                    <h2 class="contact-heading">
+
+                        Let's Build
+
+                        <span>
+                            Something
+                        </span>
+
+                    </h2>
+
+
+                    <p class="contact-text">
+
+                        Have a project idea, collaboration,
+                        internship opportunity or just want
+                        to talk electronics?
+
+                        Send me a message.
+
+                    </p>
+
+
+                    <div
+                        style="
+                        margin-top:25px;
+                        line-height:2;
+                        font-size:1.05rem;
+                        "
+                    >
+
+                        📧
+                        <strong>
+                            Namdeoadarsh@gmail.com
+                        </strong>
+
+                        <br>
+
+                        💼
+                        <strong>
+                            https://github.com/namdeoadarsh67-hub
+                        </strong>
+
+                        <br>
+
+                        📍
+                        <strong>
+                            Bhopal Madhya Pradesh India
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Contact Form -->
+
+                <form
+                    class="card contact-form"
+                    id="contactForm"
+                    action="https://api.web3forms.com/submit"
+                    method="POST"
+                >
+
+                    <h3>
+                        Message The Lab ✉
+                    </h3>
+
+
+                    <!--
+                        Get a free access key at https://web3forms.com
+                        (enter namdeoadarsh67@gmail.com, they'll email you the key)
+                        then paste it below in place of YOUR_WEB3FORMS_ACCESS_KEY
+                    -->
+
+                    <input
+                        type="hidden"
+                        name="access_key"
+                        value="04342165-94e9-4735-bf47-c7f945389673"
+                    >
+
+                    <input
+                        type="hidden"
+                        name="subject"
+                        value="New message from your portfolio site"
+                    >
+
+                    <input
+                        type="checkbox"
+                        name="botcheck"
+                        style="display:none"
+                        tabindex="-1"
+                        autocomplete="off"
+                    >
+
+
+                    <label>
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+
+                    <label>
+                        Your Email
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="you@example.com"
+                        required
+                    >
+
+
+                    <label>
+                        Your Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        placeholder="Tell me about your project..."
+                        required
+                    ></textarea>
+
+
+                    <button
+                        type="submit"
+                        class="btn green"
+                    >
+
+                        Send Message ⚡
+
+                    </button>
+
+
+                    <p id="formStatus"></p>
+
+                </form>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer>
+
+        ©
+
+        <span id="year"></span>
+
+        Adarsh Namdeo
+
+        • Built with circuits, code & curiosity ⚡
+
+    </footer>
+
+
+
+    <!-- Back to top -->
+
+    <button
+        class="back-top"
+        id="backTop"
+    >
+        ↑
+    </button>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+
+        /* =================================================
+           YEAR
+        ================================================= */
+
+        document
+            .getElementById("year")
+            .textContent =
+            new Date().getFullYear();
+
+
+
+        /* =================================================
+           CLICK SOUND
+           Plays a short sound on every button click.
+           Customize the tone, or point "file" at your own
+           audio file, using SOUND_SETTINGS below.
+        ================================================= */
+
+        const SOUND_SETTINGS = {
+
+            // Set this to an audio file path/URL (e.g. "sounds/click.mp3")
+            // to play that file instead of the built-in tone below.
+            file: "eat3.mp3",
+
+            volume: 0.7,        // 0 (silent) to 1 (loudest) - applies to both file and tone
+
+            // These only apply when "file" is null.
+            frequency: 720,     // pitch in Hz - higher number = brighter click
+            duration: 0.09,     // length of the tone in seconds
+            type: "triangle"    // "sine" | "square" | "sawtooth" | "triangle"
+
+        };
+
+
+        let audioContext = null;
+        let fileAudio = null;
+        let fileAudioSrc = null;
+
+
+        function playClickSound() {
+
+            if (SOUND_SETTINGS.file) {
+
+                // Reuse one Audio element per file so a quick run of
+                // clicks restarts the clip instead of piling up overlapping copies.
+                if (!fileAudio || fileAudioSrc !== SOUND_SETTINGS.file) {
+                    fileAudio = new Audio(SOUND_SETTINGS.file);
+                    fileAudioSrc = SOUND_SETTINGS.file;
+                }
+
+                fileAudio.volume = SOUND_SETTINGS.volume;
+                fileAudio.currentTime = 0;
+                fileAudio.play().catch(() => {});
+                return;
+
+            }
+
+            if (!audioContext) {
+                audioContext = new (window.AudioContext || window.webkitAudioContext)();
+            }
+
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+
+            oscillator.type = SOUND_SETTINGS.type;
+
+            oscillator.frequency.setValueAtTime(
+                SOUND_SETTINGS.frequency,
+                audioContext.currentTime
+            );
+
+            oscillator.frequency.exponentialRampToValueAtTime(
+                SOUND_SETTINGS.frequency * 0.6,
+                audioContext.currentTime + SOUND_SETTINGS.duration
+            );
+
+            gainNode.gain.setValueAtTime(
+                SOUND_SETTINGS.volume,
+                audioContext.currentTime
+            );
+
+            gainNode.gain.exponentialRampToValueAtTime(
+                0.0001,
+                audioContext.currentTime + SOUND_SETTINGS.duration
+            );
+
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+
+            oscillator.start();
+            oscillator.stop(audioContext.currentTime + SOUND_SETTINGS.duration);
+
+        }
+
+
+        document
+            .querySelectorAll("button, .btn, .nav-item")
+            .forEach(button => {
+
+                button.addEventListener("click", playClickSound);
+
+            });
+
+
+
+        /* =================================================
+           ACTIVE NAVIGATION
+        ================================================= */
+
+        const navItems =
+            document.querySelectorAll(".nav-item");
+
+        const sections =
+            document.querySelectorAll("section[id]");
+
+
+        const observer =
+            new IntersectionObserver(
+
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (
+                            entry.isIntersecting
+                        ) {
+
+                            navItems.forEach(item => {
+
+                                item.classList.remove(
+                                    "active"
+                                );
+
+
+                                if (
+
+                                    item.getAttribute(
+                                        "href"
+                                    )
+
+                                    ===
+
+                                    "#" +
+                                    entry.target.id
+
+                                ) {
+
+                                    item.classList.add(
+                                        "active"
+                                    );
+
+                                }
+
+                            });
+
+                        }
+
+                    });
+
+                },
+
+                {
+
+                    rootMargin:
+                        "-35% 0px -55% 0px"
+
+                }
+
+            );
+
+
+        sections.forEach(section => {
+
+            observer.observe(section);
+
+        });
+
+
+
+        /* =================================================
+           BACK TO TOP
+        ================================================= */
+
+        const backTop =
+            document.getElementById(
+                "backTop"
+            );
+
+
+        window.addEventListener(
+            "scroll",
+
+            () => {
+
+                if (
+                    window.scrollY > 500
+                ) {
+
+                    backTop.classList.add(
+                        "show"
+                    );
+
+                }
+
+                else {
+
+                    backTop.classList.remove(
+                        "show"
+                    );
+
+                }
+
+            }
+
+        );
+
+
+        backTop.addEventListener(
+            "click",
+
+            () => {
+
+                window.scrollTo({
+
+                    top:
+                        0,
+
+                    behavior:
+                        "smooth"
+
+                });
+
+            }
+
+        );
+
+
+
+        /* =================================================
+           CONTACT FORM
+        ================================================= */
+
+        document
+            .getElementById("contactForm")
+            .addEventListener(
+
+                "submit",
+
+                function(event) {
+
+                    event.preventDefault();
+
+                    const form = this;
+
+                    const status =
+                        document.getElementById("formStatus");
+
+                    const submitBtn =
+                        form.querySelector('button[type="submit"]');
+
+                    const originalBtnText =
+                        submitBtn.innerHTML;
+
+
+                    submitBtn.disabled = true;
+                    submitBtn.innerHTML = "Sending...";
+
+                    status.style.color = "";
+                    status.textContent = "";
+
+
+                    fetch(form.action, {
+
+                        method: "POST",
+                        body: new FormData(form),
+                        headers: {
+                            Accept: "application/json"
+                        }
+
+                    })
+
+                        .then(response => response.json())
+
+                        .then(data => {
+
+                            if (data.success) {
+
+                                status.style.color =
+                                    "var(--green-dark)";
+
+                                status.textContent =
+                                    "Message sent successfully ⚡";
+
+                                form.reset();
+
+                            } else {
+
+                                status.style.color =
+                                    "var(--red)";
+
+                                status.textContent =
+                                    "Something went wrong. Please try again.";
+
+                            }
+
+                        })
+
+                        .catch(() => {
+
+                            status.style.color =
+                                "var(--red)";
+
+                            status.textContent =
+                                "Network error. Please check your connection and try again.";
+
+                        })
+
+                        .finally(() => {
+
+                            submitBtn.disabled = false;
+                            submitBtn.innerHTML = originalBtnText;
+
+                        });
+
+                }
+
+            );
+
+
+
+        /* =================================================
+           CROCODILE MOUSE PARALLAX
+        ================================================= */
+
+        const crocodile =
+            document.querySelector(
+                ".crocodile"
+            );
+
+
+        document.addEventListener(
+            "mousemove",
+
+            event => {
+
+                if (
+                    window.innerWidth < 700
+                ) return;
+
+
+                const x =
+                    (
+                        event.clientX /
+                        window.innerWidth
+                        - .5
+                    ) * 8;
+
+
+                const y =
+                    (
+                        event.clientY /
+                        window.innerHeight
+                        - .5
+                    ) * 5;
+
+
+                crocodile.style.transform =
+                    `translate(${x}px, ${y}px)`;
+
+            }
+
+        );
+
+
+    </script>
+
+
+</body>
+
+</html>
