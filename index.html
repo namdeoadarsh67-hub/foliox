@@ -645,6 +645,21 @@
         }
 
 
+        .crocodile-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .crocodile-link:focus-visible {
+            outline: 4px dashed var(--brown);
+            outline-offset: 8px;
+            border-radius: 24px;
+        }
+
         .crocodile {
 
             width:
@@ -1734,11 +1749,18 @@
 
             <div class="character-area">
 
-                <img
-                    src="47700.png"
-                    class="crocodile"
-                    alt="Cartoon crocodile electronics engineer"
+                <a
+                    href="https://mascot-blue.vercel.app/"
+                    class="crocodile-link"
+                    aria-label="Open the mascot page"
+                    title="Meet the mascot"
                 >
+                    <img
+                        src="47700.png"
+                        class="crocodile"
+                        alt="Cartoon crocodile electronics engineer"
+                    >
+                </a>
 
             </div>
 
